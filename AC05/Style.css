@@ -1,0 +1,39 @@
+h1{
+    color: rgb(83, 15, 15);
+}
+body {
+    font-family: Arial;
+    margin: 10px;
+    background-color: rgb(113, 49, 49);
+}
+fieldset {
+    margin: 10px;
+    padding: 20px;
+    background-color: rgb(171, 128, 101);
+}
+.campo_pres {
+    display: flex;
+    align-items: center;
+    margin-bottom: 5px;
+}
+.seleccio_grau{
+    display: flex;
+    align-items: center;
+    margin-bottom: 5px;
+}
+label {
+    width: 150px;
+}
+input {
+    margin-right: 10px;
+}
+textarea{
+    width: 450px;
+}
+button{
+    padding-left: 10px;
+    padding-bottom: 10px;
+    padding-right: 10px;
+    padding-top: 10px;
+    background-color: rgb(55, 159, 39);
+}

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ca">
+<form action="./que_en_penses_enviat.html" method="get">
+<head>
+    <title>Formulari: Què en penses?</title>
+    <link rel="icon" href="../1. Images/ITIC LOGO.png" type="image.png">
+    <link rel="stylesheet" href="./Style.css">
+</head>
+<body>
+    <fieldset>
+        <h1>Què en penses?</h1>
+        <div>
+            <p><b>Primer, digues qui ets:</b></p>
+            <div class="campo_pres">
+                <label for="mail">Email</label>
+                <input id="mail" name="mail" type="email" placeholder=mail@iticbcn.cat required>
+            </div>
+            <div class="campo_pres">
+                <label for="nom_complet">Nom i cognoms</label>
+                <input id="nom_complet" name="nom" type="text" placeholder="Athena Guerrero" required>
+            </div>            
+            <div class="campo_pres">
+                <label for="edat">Edat</label>
+                <input id="edat" type="number" placeholder="18" required>
+            </div>
+        </div>
+        <div>
+            <p><b>Quin cicle estàs estudiant?</b></p>
+            <div class="seleccio_grau">
+                <input id="grau1" name="grau" type="radio" value="ASIX" checked>
+                <label for="grau1">ASIX</label>
+            </div>
+            <div class="seleccio_grau">
+                <input id="grau2" name="grau" type="radio" value="DAM">
+                <label for="grau2">DAM</label>
+            </div>
+            <div class="seleccio_grau">
+                <input id="grau3" name="grau" type="radio" value="DAW">
+                <label for="grau3">DAW</label>
+            </div>
+            </br>
+            <label for="curs">I en quin curs?</label>
+            <select>
+                <option>1r curs</option>
+                <option>2n curs</option>
+                <option>3r curs</option>
+            </select>
+        </div>        
+        <div>
+            <p><b>Marca els temes que t'agradaria llegir-hi més endavant!</b></p>
+            <input id="tema1" name="tema" type="checkbox" checked>
+            <label for="tema1">Intel·ligència artificial</label>
+            </br>
+            <input id="tema2" name="tema" type="checkbox">
+            <label for="tema2">Comptació quàntica</label>
+            </br>
+            <input id="tema3" name="tema" type="checkbox">
+            <label for="tema3">Supercomputadors</label>
+            </br>
+            <input id="tema4" name="tema" type="checkbox">
+            <label for="tema4">Recerca en algorítmia</label>
+        </div>
+        <div>
+            <p>Hi ha algun tema més que t'interessi? Comenta'l!</p>
+            <textarea id="comentari" name="comentari" placeholder="M'agradaria saber més sobre..." required></textarea>
+        </div>
+        </br>
+        <button type="submit">Envia la teva resposta!</button>
+    </fieldset>
+</body>
+</form>
+</html>
